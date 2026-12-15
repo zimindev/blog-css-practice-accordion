@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Practice: An FAQ Accordion with details and summary | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/css-practice-accordion-with-details-and-summary/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="faq">
+    <details class="faq__item" name="faq" open>
+      <summary>How long does delivery take?</summary>
+      <p>Usually two or three days.</p>
+    </details>
+
+    <details class="faq__item" name="faq">
+      <summary>Can I return the product?</summary>
+      <p>Yes, within 14 days.</p>
+    </details>
+
+    <details class="faq__item" name="faq">
+      <summary>How can I pay?</summary>
+      <p>By card online or in cash when you receive the order.</p>
+    </details>
+  </div>
+</body>
+</html>
